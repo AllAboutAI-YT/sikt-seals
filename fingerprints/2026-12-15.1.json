@@ -1,0 +1,10 @@
+{
+ "day": "2026-12-15",
+ "batch": 1,
+ "lo_id": 0,
+ "hi_id": 1361643,
+ "records": 28058,
+ "merkle_root": "0cca172fb3046fad8d42de6a13ce14de05329fa52dc58bcbe0c2cfd887225af6",
+ "seal_file_sha256": "30131514a1641a1b400a1af405f2f999f0ad33cb8f9bc71d9b7f8393737dc1ca",
+ "scheme": "sha256 of canonical JSON per record (manifest fields + sha256 of its exact WARC bytes); sorted; pairwise sha256"
+}
